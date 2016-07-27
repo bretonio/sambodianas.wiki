@@ -4,7 +4,7 @@ How, however, do I display and edit this installation within [Github](), rather 
 
 Some reading on this general topic, tho nothing specific to [Yellow]()
 
-[Integrate with Github](https://www.reddit.com/r/Frontend/comments/3qtoxg/looking_for_a_frontend_cms_that_intergrades_with/?st=ir4z9dli&sh=ebaeeca5)
+[Integrate with Github](https://www.reddit.com/r/Frontend/comments/3qtoxg/looking_for_a_frontend_cms_that_intergrades_with/st=ir4z9dli&sh=ebaeeca5)
 
 [Prose](http://web.appstorm.net/reviews/web-dev/forget-a-cms-a-website-using-just-github-and-prose/)
 
@@ -12,4 +12,4 @@ Some reading on this general topic, tho nothing specific to [Yellow]()
 
 [Hugo](https://gohugo.io/tutorials/github-pages-blog/)
 
-http://paulhammant.com/blog/github-as-a-cms-to-end-cmses.html
+[Github as a meta-CMS](http://paulhammant.com/blog/github-as-a-cms-to-end-cmses.html)
