@@ -2,7 +2,7 @@ This is the [Sambodianas]() wiki, used by [Colin Brayton]() to take notes on his
 
 How, however, do I display and edit this installation within [Github](), rather than merely listing its files?
 
-Some reading on this general topic, tho nothing specific to [Yellow]()
+Some reading on this general topic, though nothing specific to [Yellow]()
 
 1. [Integrate with Github](https://www.reddit.com/r/Frontend/comments/3qtoxg/looking_for_a_frontend_cms_that_intergrades_with/st=ir4z9dli&sh=ebaeeca5)
 2. [Prose](http://web.appstorm.net/reviews/web-dev/forget-a-cms-a-website-using-just-github-and-prose/)
@@ -12,4 +12,4 @@ Some reading on this general topic, tho nothing specific to [Yellow]()
 
 It appears that [Github Pages](https://pages.github.com/) is what I need. 
 
-[Read the freaking manual!](https://guides.github.com/activities/hello-world/)
+[Read the freaking manual!](https://guides.github.com/activities/hello-world/), as well as [this](https://guides.github.com/features/pages/).
