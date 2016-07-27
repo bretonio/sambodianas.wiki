@@ -1,1 +1,3 @@
-This is the sambodianas wiki, used by [Colin Brayton]() to take notes on his [Yellow CMS]() [user experience](). So far alles gut, as the Swedes are wont to say.
+This is the [Sambodianas]() wiki, used by [Colin Brayton]() to take notes on his [Yellow CMS]() [user experience](). So far so good! 
+
+How, however, do I display and edit this installation within [Github](), rather than merely listing its files?
