@@ -11,3 +11,5 @@ Some reading on this general topic, tho nothing specific to [Yellow]()
 5. [Github as a meta-CMS](http://paulhammant.com/blog/github-as-a-cms-to-end-cmses.html)
 
 It appears that [Github Pages](https://pages.github.com/) is what I need. 
+
+[Read the freaking manual!](https://guides.github.com/activities/hello-world/)
