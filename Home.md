@@ -12,4 +12,6 @@ Some reading on this general topic, though nothing specific to [Yellow]()
 
 It appears that [Github Pages](https://pages.github.com/) is what I need. 
 
+Does it work with CMS other than [Jekyll](), or by [generating a static page]() with the Yellow plugin, using [Markdown]()?
+
 [Read the freaking manual!](https://guides.github.com/activities/hello-world/), as well as [this](https://guides.github.com/features/pages/).
