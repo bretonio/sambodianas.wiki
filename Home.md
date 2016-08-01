@@ -1,8 +1,8 @@
 ####.... is where the wiki Is
 
-This is the [Sambodianas]() wiki, used by [Colin Brayton]() to take notes on his [Yellow CMS]() [user experience](). So far so good! 
+This is the [Sambodianas](sambodia) wiki, used by [Colin Brayton](colin-brayton) to take notes on his [Yellow CMS](yellow-cms) [user experience](usability). So far so good! 
 
-How, however, do I display and edit this installation within [Github](), rather than merely listing its files?
+How, however, do I display and edit this installation within [Github](git-hub), rather than merely listing its files?
 
 Try [this tutorial](http://blog.teamtreehouse.com/using-github-pages-to-host-your-website).
 More+ reading on this general topic, though not specific to [Yellow]()
