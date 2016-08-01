@@ -1,4 +1,4 @@
-=== Is Where the WIki Is
+###Is Where the WIki Is
 
 This is the [Sambodianas]() wiki, used by [Colin Brayton]() to take notes on his [Yellow CMS]() [user experience](). So far so good! 
 
